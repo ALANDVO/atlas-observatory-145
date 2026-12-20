@@ -9,7 +9,7 @@ from deeptutor.database import get_db
 router = APIRouter(prefix="/auth", tags=["auth"])
 
 # Learning surface defaults per preset
-LEARNER_DEFAULT_SURFACES = ["chat", "reading"]
+LEARNER_DEFAULT_SURFACES = ["chat", "reading", "courses"]
 
 
 def _learning_surface_for_path(path: str) -> str:
